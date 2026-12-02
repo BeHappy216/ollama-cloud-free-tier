@@ -24,6 +24,20 @@
     "discovered_from": [
       "public_cloud_library"
     ],
+    "model": "deepseek-v4-pro:0813-cloud",
+    "usage": null
+  },
+  {
+    "discovered_from": [
+      "public_cloud_library"
+    ],
+    "model": "deepseek-v4-pro:cloud",
+    "usage": null
+  },
+  {
+    "discovered_from": [
+      "public_cloud_library"
+    ],
     "model": "deepseek-v4.1-flash:1017-cloud",
     "usage": null
   },
@@ -151,13 +165,6 @@
       "public_cloud_library"
     ],
     "model": "nemotron-3-super:cloud",
-    "usage": null
-  },
-  {
-    "discovered_from": [
-      "public_cloud_library"
-    ],
-    "model": "nemotron-3-ultra:cloud",
     "usage": null
   }
 ]
