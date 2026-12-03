@@ -24,7 +24,7 @@ It answers one question:
 
 ## Models
 <!-- MODELS_TABLE_START -->
-> Last checked: 2026-12-02 01:42 UTC
+> Last checked: 2026-12-03 06:39 UTC
 
 | Model | Free? | Usage |
 |---|:---:|:---:|
@@ -68,6 +68,7 @@ It answers one question:
 | [`glm-5.2:cloud`](https://ollama.com/library/glm-5.2:cloud) | 🔒 | ▰▰▰▱ |
 | [`glm-5.3-flash:cloud`](https://ollama.com/library/glm-5.3-flash:cloud) | 🔒 | ▰▰▱▱ |
 | [`glm-5.3:cloud`](https://ollama.com/library/glm-5.3:cloud) | 🔒 | ▰▰▰▱ |
+| [`glm-5.4:cloud`](https://ollama.com/library/glm-5.4:cloud) | 🔒 | — |
 | [`glm-5:cloud`](https://ollama.com/library/glm-5:cloud) | 🔒 | ▰▰▰▱ |
 | [`hy4:cloud`](https://ollama.com/library/hy4:cloud) | 🔒 | — |
 | [`inkling-2-small:cloud`](https://ollama.com/library/inkling-2-small:cloud) | 🔒 | — |

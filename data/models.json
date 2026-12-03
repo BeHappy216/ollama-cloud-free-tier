@@ -1,6 +1,6 @@
 [
   {
-    "checked_at": "2026-12-02T01:41:34Z",
+    "checked_at": "2026-12-03T06:38:31Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "beam:cloud",
@@ -8,7 +8,7 @@
     "usage": "low"
   },
   {
-    "checked_at": "2026-12-02T01:41:37Z",
+    "checked_at": "2026-12-03T06:38:34Z",
     "error_excerpt": "clef:27b-cloud is a decision model and only supports /v1/systemone",
     "http_status": 400,
     "model": "clef:27b-cloud",
@@ -16,7 +16,7 @@
     "usage": "low"
   },
   {
-    "checked_at": "2026-12-02T01:41:40Z",
+    "checked_at": "2026-12-03T06:38:37Z",
     "error_excerpt": "clef:cloud is a decision model and only supports /v1/systemone",
     "http_status": 400,
     "model": "clef:cloud",
@@ -96,7 +96,7 @@
     "usage": "extra high"
   },
   {
-    "checked_at": "2026-12-02T01:41:50Z",
+    "checked_at": "2026-12-03T06:38:41Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "deepseek-v4.1-flash:1017-cloud",
@@ -104,7 +104,7 @@
     "usage": "medium"
   },
   {
-    "checked_at": "2026-12-02T01:41:53Z",
+    "checked_at": "2026-12-03T06:38:44Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "deepseek-v4.1-flash:cloud",
@@ -152,7 +152,7 @@
     "usage": "low"
   },
   {
-    "checked_at": "2026-12-02T01:41:56Z",
+    "checked_at": "2026-12-03T06:38:47Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "gemma4:31b-cloud",
@@ -160,7 +160,7 @@
     "usage": "low"
   },
   {
-    "checked_at": "2026-12-02T01:41:59Z",
+    "checked_at": "2026-12-03T06:38:50Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "gemma4:cloud",
@@ -192,7 +192,7 @@
     "usage": "high"
   },
   {
-    "checked_at": "2026-12-02T01:42:02Z",
+    "checked_at": "2026-12-03T06:38:53Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "glm-5.2:cloud",
@@ -200,7 +200,7 @@
     "usage": "high"
   },
   {
-    "checked_at": "2026-12-02T01:42:05Z",
+    "checked_at": "2026-12-03T06:38:56Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "glm-5.3-flash:cloud",
@@ -208,12 +208,20 @@
     "usage": "medium"
   },
   {
-    "checked_at": "2026-12-02T01:42:08Z",
+    "checked_at": "2026-12-03T06:38:59Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "glm-5.3:cloud",
     "status": "requires_subscription",
     "usage": "high"
+  },
+  {
+    "checked_at": "2026-12-03T06:39:02Z",
+    "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
+    "http_status": 402,
+    "model": "glm-5.4:cloud",
+    "status": "requires_subscription",
+    "usage": null
   },
   {
     "checked_at": "2026-07-11T04:42:13Z",
@@ -240,7 +248,7 @@
     "usage": "low"
   },
   {
-    "checked_at": "2026-12-02T01:42:11Z",
+    "checked_at": "2026-12-03T06:39:06Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "hy4:cloud",
@@ -248,7 +256,7 @@
     "usage": null
   },
   {
-    "checked_at": "2026-12-02T01:42:14Z",
+    "checked_at": "2026-12-03T06:39:09Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "inkling-2-small:cloud",
@@ -280,7 +288,7 @@
     "usage": "high"
   },
   {
-    "checked_at": "2026-12-02T01:42:18Z",
+    "checked_at": "2026-12-03T06:39:12Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "kimi-k2.7-code:cloud",
@@ -296,7 +304,7 @@
     "usage": "high"
   },
   {
-    "checked_at": "2026-12-02T01:42:21Z",
+    "checked_at": "2026-12-03T06:39:15Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "kimi-k3.1-pro:cloud",
@@ -304,7 +312,7 @@
     "usage": null
   },
   {
-    "checked_at": "2026-12-02T01:42:24Z",
+    "checked_at": "2026-12-03T06:39:18Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "kimi-k3:cloud",
@@ -312,7 +320,7 @@
     "usage": "extra high"
   },
   {
-    "checked_at": "2026-12-02T01:42:27Z",
+    "checked_at": "2026-12-03T06:39:21Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "mimo-v2.6-flash:cloud",
@@ -320,7 +328,7 @@
     "usage": null
   },
   {
-    "checked_at": "2026-12-02T01:42:30Z",
+    "checked_at": "2026-12-03T06:39:24Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "mimo-v2.6-pro:cloud",
@@ -360,7 +368,7 @@
     "usage": "medium"
   },
   {
-    "checked_at": "2026-12-02T01:42:33Z",
+    "checked_at": "2026-12-03T06:39:27Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "minimax-m3.1-flash:cloud",
@@ -368,7 +376,7 @@
     "usage": "medium"
   },
   {
-    "checked_at": "2026-12-02T01:42:36Z",
+    "checked_at": "2026-12-03T06:39:31Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "minimax-m3:cloud",
@@ -408,7 +416,7 @@
     "usage": "medium"
   },
   {
-    "checked_at": "2026-12-02T01:42:39Z",
+    "checked_at": "2026-12-03T06:39:34Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "mistral-large-4:cloud",
@@ -416,7 +424,7 @@
     "usage": "high"
   },
   {
-    "checked_at": "2026-12-02T01:42:42Z",
+    "checked_at": "2026-12-03T06:39:37Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "muse-spark-open:cloud",
@@ -432,7 +440,7 @@
     "usage": "low"
   },
   {
-    "checked_at": "2026-12-02T01:42:45Z",
+    "checked_at": "2026-12-03T06:39:40Z",
     "error_excerpt": "Add usage credits or subscribe and save up to 66%:",
     "http_status": 402,
     "model": "nemotron-3-super:cloud",
