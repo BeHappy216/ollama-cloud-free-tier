@@ -38,6 +38,13 @@
     "discovered_from": [
       "public_cloud_library"
     ],
+    "model": "ergo:cloud",
+    "usage": null
+  },
+  {
+    "discovered_from": [
+      "public_cloud_library"
+    ],
     "model": "gemma4:31b-cloud",
     "usage": null
   },
@@ -130,13 +137,6 @@
       "public_cloud_library"
     ],
     "model": "minimax-m3.1-flash:cloud",
-    "usage": null
-  },
-  {
-    "discovered_from": [
-      "public_cloud_library"
-    ],
-    "model": "minimax-m3:cloud",
     "usage": null
   },
   {
