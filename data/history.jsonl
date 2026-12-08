@@ -1525,3 +1525,26 @@
 {"checked_at": "2026-12-07T18:50:10Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "mistral-large-4:cloud", "status": "requires_subscription"}
 {"checked_at": "2026-12-07T18:50:13Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "muse-spark-open:cloud", "status": "requires_subscription"}
 {"checked_at": "2026-12-07T18:50:16Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "nemotron-3-super:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:53:39Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "beam:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:53:43Z", "error_excerpt": "clef:27b-cloud is a decision model and only supports /v1/systemone", "http_status": 400, "model": "clef:27b-cloud", "status": "unsupported"}
+{"checked_at": "2026-12-08T17:53:46Z", "error_excerpt": "clef:cloud is a decision model and only supports /v1/systemone", "http_status": 400, "model": "clef:cloud", "status": "unsupported"}
+{"checked_at": "2026-12-08T17:53:49Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "deepseek-v4.1-flash:1017-cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:53:52Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "deepseek-v4.1-flash:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:53:55Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "ergo:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:53:58Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "gemma4:31b-cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:02Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "gemma4:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:05Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "glm-5.2:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:08Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "glm-5.3-flash:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:11Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "glm-5.3:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:14Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "glm-5.4:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:17Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "hy4:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:20Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "inkling-2-small:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:24Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "kimi-k2.7-code:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:27Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "kimi-k3.1-pro:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:30Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "kimi-k3:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:33Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "mimo-v2.6-flash:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:36Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "mimo-v2.6-pro:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:39Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "minimax-m3.1-flash:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:42Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "mistral-large-4:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:46Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "muse-spark-open:cloud", "status": "requires_subscription"}
+{"checked_at": "2026-12-08T17:54:49Z", "error_excerpt": "Add usage credits or subscribe and save up to 66%:", "http_status": 402, "model": "nemotron-3-super:cloud", "status": "requires_subscription"}
