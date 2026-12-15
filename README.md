@@ -24,7 +24,7 @@ It answers one question:
 
 ## Models
 <!-- MODELS_TABLE_START -->
-> Last checked: 2026-12-13 21:07 UTC
+> Last checked: 2026-12-15 01:01 UTC
 
 | Model | Free? | Usage |
 |---|:---:|:---:|
@@ -61,6 +61,7 @@ It answers one question:
 | [`deepseek-v4-pro:cloud`](https://ollama.com/library/deepseek-v4-pro:cloud) | 🔒 | ▰▰▰▰ |
 | [`deepseek-v4-pro:preview-cloud`](https://ollama.com/library/deepseek-v4-pro:preview-cloud) | 🔒 | ▰▰▰▰ |
 | [`deepseek-v4.1-flash:1017-cloud`](https://ollama.com/library/deepseek-v4.1-flash:1017-cloud) | 🔒 | ▰▰▱▱ |
+| [`deepseek-v4.1-flash:1214-cloud`](https://ollama.com/library/deepseek-v4.1-flash:1214-cloud) | 🔒 | — |
 | [`deepseek-v4.1-flash:cloud`](https://ollama.com/library/deepseek-v4.1-flash:cloud) | 🔒 | ▰▰▱▱ |
 | [`ergo:cloud`](https://ollama.com/library/ergo:cloud) | 🔒 | — |
 | [`gemma4:31b-cloud`](https://ollama.com/library/gemma4:31b-cloud) | 🔒 | ▰▱▱▱ |
