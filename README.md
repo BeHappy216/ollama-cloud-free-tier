@@ -24,7 +24,7 @@ It answers one question:
 
 ## Models
 <!-- MODELS_TABLE_START -->
-> Last checked: 2026-12-17 12:40 UTC
+> Last checked: 2026-12-18 12:15 UTC
 
 | Model | Free? | Usage |
 |---|:---:|:---:|
@@ -93,6 +93,8 @@ It answers one question:
 | [`nemotron-3-ultra:cloud`](https://ollama.com/library/nemotron-3-ultra:cloud) | 🔒 | ▰▰▰▱ |
 | [`qwen3.5:397b-cloud`](https://ollama.com/library/qwen3.5:397b-cloud) | 🔒 | ▰▰▱▱ |
 | [`qwen3.5:cloud`](https://ollama.com/library/qwen3.5:cloud) | 🔒 | ▰▰▱▱ |
+| [`clef-2:35b-a3b-cloud`](https://ollama.com/library/clef-2:35b-a3b-cloud) | ⛔ | — |
+| [`clef-2:cloud`](https://ollama.com/library/clef-2:cloud) | ⛔ | — |
 | [`clef:27b-cloud`](https://ollama.com/library/clef:27b-cloud) | ⛔ | ▰▱▱▱ |
 | [`clef:cloud`](https://ollama.com/library/clef:cloud) | ⛔ | ▰▱▱▱ |
 <!-- MODELS_TABLE_END -->

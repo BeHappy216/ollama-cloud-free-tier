@@ -10,6 +10,20 @@
     "discovered_from": [
       "public_cloud_library"
     ],
+    "model": "clef-2:35b-a3b-cloud",
+    "usage": null
+  },
+  {
+    "discovered_from": [
+      "public_cloud_library"
+    ],
+    "model": "clef-2:cloud",
+    "usage": null
+  },
+  {
+    "discovered_from": [
+      "public_cloud_library"
+    ],
     "model": "clef:27b-cloud",
     "usage": null
   },
@@ -18,20 +32,6 @@
       "public_cloud_library"
     ],
     "model": "clef:cloud",
-    "usage": null
-  },
-  {
-    "discovered_from": [
-      "public_cloud_library"
-    ],
-    "model": "deepseek-v4-pro:0813-cloud",
-    "usage": null
-  },
-  {
-    "discovered_from": [
-      "public_cloud_library"
-    ],
-    "model": "deepseek-v4-pro:cloud",
     "usage": null
   },
   {
