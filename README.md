@@ -24,7 +24,7 @@ It answers one question:
 
 ## Models
 <!-- MODELS_TABLE_START -->
-> Last checked: 2026-12-19 11:42 UTC
+> Last checked: 2026-12-20 11:50 UTC
 
 | Model | Free? | Usage |
 |---|:---:|:---:|
