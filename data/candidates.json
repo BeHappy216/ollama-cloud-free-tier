@@ -150,13 +150,6 @@
     "discovered_from": [
       "public_cloud_library"
     ],
-    "model": "minimax-m3:cloud",
-    "usage": null
-  },
-  {
-    "discovered_from": [
-      "public_cloud_library"
-    ],
     "model": "mistral-large-4:cloud",
     "usage": null
   },
@@ -172,6 +165,13 @@
       "public_cloud_library"
     ],
     "model": "nemotron-3-super:cloud",
+    "usage": null
+  },
+  {
+    "discovered_from": [
+      "public_cloud_library"
+    ],
+    "model": "nemotron-3.5-super:cloud",
     "usage": null
   }
 ]

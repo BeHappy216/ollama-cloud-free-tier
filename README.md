@@ -24,7 +24,7 @@ It answers one question:
 
 ## Models
 <!-- MODELS_TABLE_START -->
-> Last checked: 2026-12-23 13:23 UTC
+> Last checked: 2026-12-24 13:31 UTC
 
 | Model | Free? | Usage |
 |---|:---:|:---:|
@@ -91,6 +91,7 @@ It answers one question:
 | [`muse-spark-open:cloud`](https://ollama.com/library/muse-spark-open:cloud) | 🔒 | ▰▰▰▱ |
 | [`nemotron-3-super:cloud`](https://ollama.com/library/nemotron-3-super:cloud) | 🔒 | ▰▰▱▱ |
 | [`nemotron-3-ultra:cloud`](https://ollama.com/library/nemotron-3-ultra:cloud) | 🔒 | ▰▰▰▱ |
+| [`nemotron-3.5-super:cloud`](https://ollama.com/library/nemotron-3.5-super:cloud) | 🔒 | — |
 | [`qwen3.5:397b-cloud`](https://ollama.com/library/qwen3.5:397b-cloud) | 🔒 | ▰▰▱▱ |
 | [`qwen3.5:cloud`](https://ollama.com/library/qwen3.5:cloud) | 🔒 | ▰▰▱▱ |
 | [`clef-2:35b-a3b-cloud`](https://ollama.com/library/clef-2:35b-a3b-cloud) | ⛔ | — |
